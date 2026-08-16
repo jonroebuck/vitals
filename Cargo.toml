@@ -1,0 +1,16 @@
+[package]
+name = "vitals"
+version = "0.1.0"
+edition = "2021"
+description = "Minimal shared library for exposing a /health endpoint via Axum"
+license = "MIT"
+
+[dependencies]
+axum = "0.7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+
+[dev-dependencies]
+axum-test = "15"
+tokio = { version = "1", features = ["full"] }
